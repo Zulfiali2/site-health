@@ -1,0 +1,3041 @@
+{
+ "date": "2026-12-28",
+ "wpLatest": "7.2",
+ "sites": [
+  {
+   "name": "Ross McKinley",
+   "url": "https://rossmckinley.com/",
+   "group": "Accounting & finance",
+   "env": "live",
+   "id": "rossmckinley-com",
+   "score": 83,
+   "status": "attention",
+   "checks": {
+    "checked": "2026-12-28T12:31:02.716Z",
+    "https": true,
+    "up": true,
+    "status": 200,
+    "error": null,
+    "responseMs": 599,
+    "finalUrl": "https://rossmckinley.com/",
+    "httpsRedirect": true,
+    "ssl": {
+     "ok": true,
+     "valid": true,
+     "error": null,
+     "issuer": "Let's Encrypt",
+     "expires": "2027-03-09",
+     "daysLeft": 70
+    },
+    "domain": {
+     "ok": false,
+     "error": "AbortError"
+    },
+    "headers": {
+     "hsts": true,
+     "nosniff": true,
+     "frame": true,
+     "server": "Apache",
+     "poweredBy": null,
+     "cache": null
+    },
+    "php": null,
+    "page": {
+     "title": "Chartered Accountants in London | Ross McKinely",
+     "description": "Expert Local Chartered Accountants in London Offering Comprehensive Range of Accounting, Tax & Financial Services for Individuals & Businesses.",
+     "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+     "ogImage": false,
+     "canonical": true,
+     "viewport": true,
+     "lang": "en-GB",
+     "h1": 1,
+     "wordpress": "hidden",
+     "elementor": "4.4.4",
+     "woocommerce": null,
+     "images": 78,
+     "imagesNoAlt": 5,
+     "mixedContent": 0,
+     "bytes": 355617,
+     "linkCount": 22
+    },
+    "wordpress": "hidden",
+    "wordpressLatest": "7.2",
+    "security": {
+     "usersExposed": 0,
+     "xmlrpc": true,
+     "readme": true
+    },
+    "seo": {
+     "robotsTxt": true,
+     "sitemap": "sitemap_index.xml",
+     "blockedByRobots": false
+    },
+    "links": {
+     "checked": 22,
+     "broken": []
+    }
+   },
+   "lighthouse": {
+    "performance": 28,
+    "accessibility": 85,
+    "bestPractices": 75,
+    "seo": 85,
+    "lcp": "5.1 s",
+    "cls": "0.58",
+    "tbt": "580 ms",
+    "weightKB": 1639,
+    "topFix": [
+     "Eliminate render-blocking resources",
+     "Use HTTP/2",
+     "Initial server response time was short"
+    ]
+   },
+   "issues": [
+    {
+     "sev": "serious",
+     "key": "slow-mobile",
+     "title": "Very slow on mobile (speed 28/100)",
+     "fix": "Biggest wins: Eliminate render-blocking resources; Use HTTP/2; Initial server response time was short"
+    },
+    {
+     "sev": "info",
+     "key": "xmlrpc",
+     "title": "XML-RPC is enabled (common attack target)",
+     "fix": "Disable XML-RPC if Jetpack/apps don't need it."
+    },
+    {
+     "sev": "info",
+     "key": "readme",
+     "title": "readme.html reveals WordPress details",
+     "fix": "Delete /readme.html from the server."
+    }
+   ]
+  },
+  {
+   "name": "F&A Accountants",
+   "url": "https://faaccountants.com/",
+   "group": "Accounting & finance",
+   "env": "live",
+   "id": "faaccountants-com",
+   "score": 83,
+   "status": "attention",
+   "checks": {
+    "checked": "2026-12-28T12:31:02.717Z",
+    "https": true,
+    "up": true,
+    "status": 200,
+    "error": null,
+    "responseMs": 691,
+    "finalUrl": "https://faaccountants.com/",
+    "httpsRedirect": true,
+    "ssl": {
+     "ok": true,
+     "valid": true,
+     "error": null,
+     "issuer": "Let's Encrypt",
+     "expires": "2027-02-17",
+     "daysLeft": 50
+    },
+    "domain": {
+     "ok": false,
+     "error": "AbortError"
+    },
+    "headers": {
+     "hsts": true,
+     "nosniff": true,
+     "frame": true,
+     "server": "hcdn",
+     "poweredBy": null,
+     "cache": null
+    },
+    "php": null,
+    "page": {
+     "title": "Hospitality Accountants London | Book Free Consultation Now",
+     "description": "Specialist Hospitality Accountants London for restaurants, hotels and cafés. Get expert VAT, payroll, bookkeeping and tax planning support.",
+     "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+     "ogImage": false,
+     "canonical": true,
+     "viewport": true,
+     "lang": "en-GB",
+     "h1": 1,
+     "wordpress": "hidden",
+     "elementor": "4.4.4",
+     "woocommerce": null,
+     "images": 41,
+     "imagesNoAlt": 0,
+     "mixedContent": 0,
+     "bytes": 282932,
+     "linkCount": 36
+    },
+    "wordpress": "hidden",
+    "wordpressLatest": "7.2",
+    "security": {
+     "usersExposed": 0,
+     "xmlrpc": true,
+     "readme": true
+    },
+    "seo": {
+     "robotsTxt": true,
+     "sitemap": "sitemap_index.xml",
+     "blockedByRobots": false
+    },
+    "links": {
+     "checked": 36,
+     "broken": []
+    }
+   },
+   "lighthouse": {
+    "performance": 42,
+    "accessibility": 93,
+    "bestPractices": 75,
+    "seo": 100,
+    "lcp": "8.5 s",
+    "cls": "0",
+    "tbt": "1,030 ms",
+    "weightKB": 3275,
+    "topFix": [
+     "Reduce unused JavaScript",
+     "Reduce initial server response time"
+    ]
+   },
+   "issues": [
+    {
+     "sev": "serious",
+     "key": "slow-mobile",
+     "title": "Very slow on mobile (speed 42/100)",
+     "fix": "Biggest wins: Reduce unused JavaScript; Reduce initial server response time"
+    },
+    {
+     "sev": "info",
+     "key": "xmlrpc",
+     "title": "XML-RPC is enabled (common attack target)",
+     "fix": "Disable XML-RPC if Jetpack/apps don't need it."
+    },
+    {
+     "sev": "info",
+     "key": "readme",
+     "title": "readme.html reveals WordPress details",
+     "fix": "Delete /readme.html from the server."
+    }
+   ]
+  },
+  {
+   "name": "Fiscal Focus Accountants",
+   "url": "https://fiscalfocusaccountantsltd.uk/",
+   "group": "Accounting & finance",
+   "env": "live",
+   "id": "fiscalfocusaccountantsltd-uk",
+   "score": 72,
+   "status": "attention",
+   "checks": {
+    "checked": "2026-12-28T12:31:02.718Z",
+    "https": true,
+    "up": true,
+    "status": 200,
+    "error": null,
+    "responseMs": 675,
+    "finalUrl": "https://fiscalfocusaccountantsltd.uk/",
+    "httpsRedirect": true,
+    "ssl": {
+     "ok": true,
+     "valid": true,
+     "error": null,
+     "issuer": "Let's Encrypt",
+     "expires": "2027-03-14",
+     "daysLeft": 75
+    },
+    "domain": {
+     "ok": false,
+     "error": "AbortError"
+    },
+    "headers": {
+     "hsts": true,
+     "nosniff": true,
+     "frame": true,
+     "server": "Apache",
+     "poweredBy": null,
+     "cache": null
+    },
+    "php": null,
+    "page": {
+     "title": null,
+     "description": null,
+     "robots": "max-image-preview:large",
+     "ogImage": false,
+     "canonical": true,
+     "viewport": true,
+     "lang": "en-US",
+     "h1": 0,
+     "wordpress": "hidden",
+     "elementor": "4.4.4",
+     "woocommerce": "yes",
+     "images": 21,
+     "imagesNoAlt": 21,
+     "mixedContent": 0,
+     "bytes": 272850,
+     "linkCount": 19
+    },
+    "wordpress": "hidden",
+    "wordpressLatest": "7.2",
+    "security": {
+     "usersExposed": 0,
+     "xmlrpc": true,
+     "readme": true
+    },
+    "seo": {
+     "robotsTxt": true,
+     "sitemap": "wp-sitemap.xml",
+     "blockedByRobots": false
+    },
+    "links": {
+     "checked": 19,
+     "broken": []
+    }
+   },
+   "lighthouse": {
+    "performance": 65,
+    "accessibility": 81,
+    "bestPractices": 96,
+    "seo": 77,
+    "lcp": "7.6 s",
+    "cls": "0.012",
+    "tbt": "60 ms",
+    "weightKB": 1262,
+    "topFix": [
+     "Eliminate render-blocking resources",
+     "Serve images in next-gen formats",
+     "Defer offscreen images"
+    ]
+   },
+   "issues": [
+    {
+     "sev": "warning",
+     "key": "no-title",
+     "title": "Homepage has no title tag",
+     "fix": "Set an SEO title in Yoast / Rank Math."
+    },
+    {
+     "sev": "warning",
+     "key": "no-description",
+     "title": "Homepage has no meta description",
+     "fix": "Write a 150–160 character description in the SEO plugin."
+    },
+    {
+     "sev": "warning",
+     "key": "no-h1",
+     "title": "Homepage has no H1 heading",
+     "fix": "Make the main hero heading an H1 in Elementor."
+    },
+    {
+     "sev": "warning",
+     "key": "slow-mobile",
+     "title": "Slow on mobile (speed 65/100)",
+     "fix": "Biggest wins: Eliminate render-blocking resources; Serve images in next-gen formats; Defer offscreen images"
+    },
+    {
+     "sev": "warning",
+     "key": "seo-score",
+     "title": "Google SEO checks score 77/100",
+     "fix": "Run Lighthouse → SEO and fix the listed items."
+    },
+    {
+     "sev": "info",
+     "key": "alt-text",
+     "title": "21 images have no alt text",
+     "fix": "Add alt text in the Media Library (helps SEO and accessibility)."
+    },
+    {
+     "sev": "info",
+     "key": "xmlrpc",
+     "title": "XML-RPC is enabled (common attack target)",
+     "fix": "Disable XML-RPC if Jetpack/apps don't need it."
+    },
+    {
+     "sev": "info",
+     "key": "readme",
+     "title": "readme.html reveals WordPress details",
+     "fix": "Delete /readme.html from the server."
+    }
+   ]
+  },
+  {
+   "name": "White Weaver Accountants",
+   "url": "https://whiteweaveraccountants.com/",
+   "group": "Accounting & finance",
+   "env": "live",
+   "id": "whiteweaveraccountants-com",
+   "score": 83,
+   "status": "attention",
+   "checks": {
+    "checked": "2026-12-28T12:31:02.719Z",
+    "https": true,
+    "up": true,
+    "status": 200,
+    "error": null,
+    "responseMs": 802,
+    "finalUrl": "https://whiteweaveraccountants.com/",
+    "httpsRedirect": true,
+    "ssl": {
+     "ok": true,
+     "valid": true,
+     "error": null,
+     "issuer": "Let's Encrypt",
+     "expires": "2027-03-10",
+     "daysLeft": 71
+    },
+    "domain": {
+     "ok": false,
+     "error": "AbortError"
+    },
+    "headers": {
+     "hsts": true,
+     "nosniff": true,
+     "frame": true,
+     "server": "hcdn",
+     "poweredBy": null,
+     "cache": null
+    },
+    "php": null,
+    "page": {
+     "title": "Accountants in London | Free Fixed Quote in 48 Hours",
+     "description": "Looking for trusted accountants in London? We provide accounting, tax, VAT, payroll & bookkeeping for businesses. 25+ years experience. Get a free quote today.",
+     "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+     "ogImage": true,
+     "canonical": true,
+     "viewport": true,
+     "lang": "en-GB",
+     "h1": 1,
+     "wordpress": "hidden",
+     "elementor": "4.4.4",
+     "woocommerce": "yes",
+     "images": 90,
+     "imagesNoAlt": 1,
+     "mixedContent": 0,
+     "bytes": 451208,
+     "linkCount": 27
+    },
+    "wordpress": "hidden",
+    "wordpressLatest": "7.2",
+    "security": {
+     "usersExposed": 0,
+     "xmlrpc": true,
+     "readme": true
+    },
+    "seo": {
+     "robotsTxt": true,
+     "sitemap": "sitemap_index.xml",
+     "blockedByRobots": false
+    },
+    "links": {
+     "checked": 27,
+     "broken": []
+    }
+   },
+   "lighthouse": {
+    "performance": 44,
+    "accessibility": 89,
+    "bestPractices": 75,
+    "seo": 100,
+    "lcp": "7.4 s",
+    "cls": "0.01",
+    "tbt": "1,080 ms",
+    "weightKB": 2468,
+    "topFix": [
+     "Reduce initial server response time",
+     "Eliminate render-blocking resources",
+     "Reduce unused CSS"
+    ]
+   },
+   "issues": [
+    {
+     "sev": "serious",
+     "key": "slow-mobile",
+     "title": "Very slow on mobile (speed 44/100)",
+     "fix": "Biggest wins: Reduce initial server response time; Eliminate render-blocking resources; Reduce unused CSS"
+    },
+    {
+     "sev": "info",
+     "key": "xmlrpc",
+     "title": "XML-RPC is enabled (common attack target)",
+     "fix": "Disable XML-RPC if Jetpack/apps don't need it."
+    },
+    {
+     "sev": "info",
+     "key": "readme",
+     "title": "readme.html reveals WordPress details",
+     "fix": "Delete /readme.html from the server."
+    }
+   ]
+  },
+  {
+   "name": "White Weaver (staging)",
+   "url": "https://whiteweaver.aqftrading.co.uk/",
+   "group": "Accounting & finance",
+   "env": "staging",
+   "id": "whiteweaver-aqftrading-co-uk",
+   "score": 60,
+   "status": "critical",
+   "checks": {
+    "checked": "2026-12-28T12:31:06.792Z",
+    "https": true,
+    "up": false,
+    "status": 503,
+    "error": null,
+    "responseMs": 189,
+    "finalUrl": "https://whiteweaver.aqftrading.co.uk/",
+    "httpsRedirect": false,
+    "ssl": {
+     "ok": true,
+     "valid": true,
+     "error": null,
+     "issuer": "Let's Encrypt",
+     "expires": "2027-02-14",
+     "daysLeft": 48
+    },
+    "domain": {
+     "ok": false,
+     "error": "AbortError"
+    }
+   },
+   "lighthouse": null,
+   "issues": [
+    {
+     "sev": "critical",
+     "key": "down",
+     "title": "Site returns an error (HTTP 503)",
+     "fix": "Check the hosting account, DNS and server error logs."
+    }
+   ]
+  },
+  {
+   "name": "MedTax Advisors",
+   "url": "https://medtaxadvisors.co.uk/",
+   "group": "Accounting & finance",
+   "env": "live",
+   "id": "medtaxadvisors-co-uk",
+   "score": 93,
+   "status": "healthy",
+   "checks": {
+    "checked": "2026-12-28T12:31:07.237Z",
+    "https": true,
+    "up": true,
+    "status": 200,
+    "error": null,
+    "responseMs": 510,
+    "finalUrl": "https://medtaxadvisors.co.uk/",
+    "httpsRedirect": true,
+    "ssl": {
+     "ok": true,
+     "valid": true,
+     "error": null,
+     "issuer": "Let's Encrypt",
+     "expires": "2027-01-30",
+     "daysLeft": 33
+    },
+    "domain": {
+     "ok": false,
+     "error": "AbortError"
+    },
+    "headers": {
+     "hsts": true,
+     "nosniff": true,
+     "frame": true,
+     "server": "Apache",
+     "poweredBy": null,
+     "cache": null
+    },
+    "php": null,
+    "page": {
+     "title": "Medical Accountants UK | Specialist Accountants for Doctors",
+     "description": "Medical Accountants UK helping doctors, GPs, clinics, and healthcare professionals reduce tax, stay compliant, and grow with expert advice.",
+     "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+     "ogImage": true,
+     "canonical": true,
+     "viewport": true,
+     "lang": "en-GB",
+     "h1": 1,
+     "wordpress": "hidden",
+     "elementor": "4.4.4",
+     "woocommerce": "yes",
+     "images": 138,
+     "imagesNoAlt": 0,
+     "mixedContent": 0,
+     "bytes": 340146,
+     "linkCount": 19
+    },
+    "wordpress": "hidden",
+    "wordpressLatest": "7.2",
+    "security": {
+     "usersExposed": 0,
+     "xmlrpc": true,
+     "readme": true
+    },
+    "seo": {
+     "robotsTxt": true,
+     "sitemap": "sitemap_index.xml",
+     "blockedByRobots": false
+    },
+    "links": {
+     "checked": 19,
+     "broken": []
+    }
+   },
+   "lighthouse": {
+    "performance": 64,
+    "accessibility": 94,
+    "bestPractices": 100,
+    "seo": 92,
+    "lcp": "8.4 s",
+    "cls": "0.02",
+    "tbt": "190 ms",
+    "weightKB": 1156,
+    "topFix": [
+     "Eliminate render-blocking resources",
+     "Serve images in next-gen formats",
+     "Use HTTP/2"
+    ]
+   },
+   "issues": [
+    {
+     "sev": "warning",
+     "key": "slow-mobile",
+     "title": "Slow on mobile (speed 64/100)",
+     "fix": "Biggest wins: Eliminate render-blocking resources; Serve images in next-gen formats; Use HTTP/2"
+    },
+    {
+     "sev": "info",
+     "key": "xmlrpc",
+     "title": "XML-RPC is enabled (common attack target)",
+     "fix": "Disable XML-RPC if Jetpack/apps don't need it."
+    },
+    {
+     "sev": "info",
+     "key": "readme",
+     "title": "readme.html reveals WordPress details",
+     "fix": "Delete /readme.html from the server."
+    }
+   ]
+  },
+  {
+   "name": "Pacific Horizon",
+   "url": "https://pacifichorizon.ae/",
+   "group": "Accounting & finance",
+   "env": "live",
+   "id": "pacifichorizon-ae",
+   "score": 78,
+   "status": "attention",
+   "checks": {
+    "checked": "2026-12-28T12:31:07.460Z",
+    "https": true,
+    "up": true,
+    "status": 200,
+    "error": null,
+    "responseMs": 908,
+    "finalUrl": "https://pacifichorizon.ae/",
+    "httpsRedirect": true,
+    "ssl": {
+     "ok": true,
+     "valid": true,
+     "error": null,
+     "issuer": "Let's Encrypt",
+     "expires": "2027-01-30",
+     "daysLeft": 32
+    },
+    "domain": {
+     "ok": false,
+     "error": "HTTP 404"
+    },
+    "headers": {
+     "hsts": true,
+     "nosniff": true,
+     "frame": true,
+     "server": "Apache",
+     "poweredBy": null,
+     "cache": null
+    },
+    "php": null,
+    "page": {
+     "title": "Business Setup Consultants in UAE | Get A Free Quote",
+     "description": "Launch your business with trusted Business Setup Consultants in UAE. Expert company formation, PRO, tax, licensing, and accounting solutions.",
+     "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+     "ogImage": false,
+     "canonical": true,
+     "viewport": true,
+     "lang": "en-GB",
+     "h1": 1,
+     "wordpress": "hidden",
+     "elementor": "4.4.4",
+     "woocommerce": null,
+     "images": 45,
+     "imagesNoAlt": 3,
+     "mixedContent": 0,
+     "bytes": 178799,
+     "linkCount": 44
+    },
+    "wordpress": "hidden",
+    "wordpressLatest": "7.2",
+    "security": {
+     "usersExposed": 0,
+     "xmlrpc": true,
+     "readme": true
+    },
+    "seo": {
+     "robotsTxt": true,
+     "sitemap": "sitemap_index.xml",
+     "blockedByRobots": false
+    },
+    "links": {
+     "checked": 40,
+     "broken": [
+      {
+       "url": "https://pacifichorizon.ae/?page_id=3152",
+       "status": 404,
+       "error": null
+      },
+      {
+       "url": "https://pacifichorizon.ae/?page_id=3157",
+       "status": 404,
+       "error": null
+      }
+     ]
+    }
+   },
+   "lighthouse": {
+    "performance": 40,
+    "accessibility": 93,
+    "bestPractices": 75,
+    "seo": 100,
+    "lcp": "12.4 s",
+    "cls": "0.016",
+    "tbt": "1,040 ms",
+    "weightKB": 2740,
+    "topFix": [
+     "Eliminate render-blocking resources",
+     "Use HTTP/2",
+     "Reduce unused JavaScript"
+    ]
+   },
+   "issues": [
+    {
+     "sev": "serious",
+     "key": "slow-mobile",
+     "title": "Very slow on mobile (speed 40/100)",
+     "fix": "Biggest wins: Eliminate render-blocking resources; Use HTTP/2; Reduce unused JavaScript"
+    },
+    {
+     "sev": "warning",
+     "key": "broken-links",
+     "title": "2 broken link(s) on the homepage",
+     "fix": "Fix or remove: /, /"
+    },
+    {
+     "sev": "info",
+     "key": "xmlrpc",
+     "title": "XML-RPC is enabled (common attack target)",
+     "fix": "Disable XML-RPC if Jetpack/apps don't need it."
+    },
+    {
+     "sev": "info",
+     "key": "readme",
+     "title": "readme.html reveals WordPress details",
+     "fix": "Delete /readme.html from the server."
+    }
+   ]
+  },
+  {
+   "name": "AQF Trading",
+   "url": "https://www.aqftrading.co.uk/",
+   "group": "Accounting & finance",
+   "env": "live",
+   "id": "aqftrading-co-uk",
+   "score": 73,
+   "status": "attention",
+   "checks": {
+    "checked": "2026-12-28T12:31:10.292Z",
+    "https": true,
+    "up": true,
+    "status": 200,
+    "error": null,
+    "responseMs": 309,
+    "finalUrl": "https://www.aqftrading.co.uk/",
+    "httpsRedirect": false,
+    "ssl": {
+     "ok": true,
+     "valid": true,
+     "error": null,
+     "issuer": "Let's Encrypt",
+     "expires": "2027-01-30",
+     "daysLeft": 32
+    },
+    "domain": {
+     "ok": false,
+     "error": "AbortError"
+    },
+    "headers": {
+     "hsts": false,
+     "nosniff": false,
+     "frame": false,
+     "server": "Apache",
+     "poweredBy": null,
+     "cache": null
+    },
+    "php": null,
+    "page": {
+     "title": "AQF Marketing — Turn Clicks into Customers",
+     "description": "UK-based digital growth agency helping brands grow, sell and scale online through social media, TikTok Shop, SEO and high-converting websites.",
+     "robots": null,
+     "ogImage": true,
+     "canonical": false,
+     "viewport": true,
+     "lang": "en",
+     "h1": 1,
+     "wordpress": null,
+     "elementor": null,
+     "woocommerce": null,
+     "images": 47,
+     "imagesNoAlt": 6,
+     "mixedContent": 0,
+     "bytes": 41011,
+     "linkCount": 1
+    },
+    "wordpress": null,
+    "wordpressLatest": "7.2",
+    "security": {
+     "usersExposed": 0,
+     "xmlrpc": false,
+     "readme": false
+    },
+    "seo": {
+     "robotsTxt": false,
+     "sitemap": null,
+     "blockedByRobots": false
+    },
+    "links": {
+     "checked": 1,
+     "broken": []
+    }
+   },
+   "lighthouse": {
+    "performance": 68,
+    "accessibility": 91,
+    "bestPractices": 96,
+    "seo": 100,
+    "lcp": "16.6 s",
+    "cls": "0",
+    "tbt": "180 ms",
+    "weightKB": 61209,
+    "topFix": [
+     "Eliminate render-blocking resources",
+     "Use HTTP/2"
+    ]
+   },
+   "issues": [
+    {
+     "sev": "serious",
+     "key": "no-https-redirect",
+     "title": "http:// does not redirect to https://",
+     "fix": "Force HTTPS in the hosting panel or Really Simple SSL."
+    },
+    {
+     "sev": "warning",
+     "key": "no-sitemap",
+     "title": "No XML sitemap found",
+     "fix": "Enable the sitemap in Yoast / Rank Math and submit it to Search Console."
+    },
+    {
+     "sev": "warning",
+     "key": "slow-mobile",
+     "title": "Slow on mobile (speed 68/100)",
+     "fix": "Biggest wins: Eliminate render-blocking resources; Use HTTP/2"
+    },
+    {
+     "sev": "info",
+     "key": "alt-text",
+     "title": "6 images have no alt text",
+     "fix": "Add alt text in the Media Library (helps SEO and accessibility)."
+    },
+    {
+     "sev": "info",
+     "key": "no-hsts",
+     "title": "No HSTS security header",
+     "fix": "Add Strict-Transport-Security via the host or a headers plugin."
+    }
+   ]
+  },
+  {
+   "name": "Cubeline London",
+   "url": "https://cubelinelondonltd.co.uk/",
+   "group": "Fashion & e-commerce",
+   "env": "live",
+   "id": "cubelinelondonltd-co-uk",
+   "score": 77,
+   "status": "attention",
+   "checks": {
+    "checked": "2026-12-28T12:31:11.590Z",
+    "https": true,
+    "up": true,
+    "status": 200,
+    "error": null,
+    "responseMs": 3079,
+    "finalUrl": "https://cubelinelondonltd.co.uk/",
+    "httpsRedirect": true,
+    "ssl": {
+     "ok": true,
+     "valid": true,
+     "error": null,
+     "issuer": "Let's Encrypt",
+     "expires": "2027-02-15",
+     "daysLeft": 48
+    },
+    "domain": {
+     "ok": true,
+     "expires": "2028-01-21",
+     "daysLeft": 388,
+     "registrar": "Realtime Register BV t/a Axidomains"
+    },
+    "headers": {
+     "hsts": true,
+     "nosniff": true,
+     "frame": true,
+     "server": "hcdn",
+     "poweredBy": null,
+     "cache": null
+    },
+    "php": null,
+    "page": {
+     "title": null,
+     "description": null,
+     "robots": "max-image-preview:large",
+     "ogImage": false,
+     "canonical": true,
+     "viewport": true,
+     "lang": "en-US",
+     "h1": 0,
+     "wordpress": "hidden",
+     "elementor": "4.4.4",
+     "woocommerce": "yes",
+     "images": 27,
+     "imagesNoAlt": 25,
+     "mixedContent": 0,
+     "bytes": 196469,
+     "linkCount": 17
+    },
+    "wordpress": "hidden",
+    "wordpressLatest": "7.2",
+    "security": {
+     "usersExposed": 0,
+     "xmlrpc": true,
+     "readme": true
+    },
+    "seo": {
+     "robotsTxt": true,
+     "sitemap": "wp-sitemap.xml",
+     "blockedByRobots": false
+    },
+    "links": {
+     "checked": 17,
+     "broken": []
+    }
+   },
+   "lighthouse": {
+    "performance": 78,
+    "accessibility": 91,
+    "bestPractices": 100,
+    "seo": 85,
+    "lcp": "4.6 s",
+    "cls": "0.002",
+    "tbt": "60 ms",
+    "weightKB": 538,
+    "topFix": [
+     "Eliminate render-blocking resources",
+     "Reduce initial server response time"
+    ]
+   },
+   "issues": [
+    {
+     "sev": "warning",
+     "key": "no-title",
+     "title": "Homepage has no title tag",
+     "fix": "Set an SEO title in Yoast / Rank Math."
+    },
+    {
+     "sev": "warning",
+     "key": "no-description",
+     "title": "Homepage has no meta description",
+     "fix": "Write a 150–160 character description in the SEO plugin."
+    },
+    {
+     "sev": "warning",
+     "key": "no-h1",
+     "title": "Homepage has no H1 heading",
+     "fix": "Make the main hero heading an H1 in Elementor."
+    },
+    {
+     "sev": "warning",
+     "key": "slow-server",
+     "title": "Server is slow to respond (3.1 s)",
+     "fix": "Enable page caching (LiteSpeed Cache / WP Rocket) or upgrade hosting."
+    },
+    {
+     "sev": "info",
+     "key": "alt-text",
+     "title": "25 images have no alt text",
+     "fix": "Add alt text in the Media Library (helps SEO and accessibility)."
+    },
+    {
+     "sev": "info",
+     "key": "xmlrpc",
+     "title": "XML-RPC is enabled (common attack target)",
+     "fix": "Disable XML-RPC if Jetpack/apps don't need it."
+    },
+    {
+     "sev": "info",
+     "key": "readme",
+     "title": "readme.html reveals WordPress details",
+     "fix": "Delete /readme.html from the server."
+    }
+   ]
+  },
+  {
+   "name": "Glory Fashion",
+   "url": "https://gloryfashion.co.uk/",
+   "group": "Fashion & e-commerce",
+   "env": "live",
+   "id": "gloryfashion-co-uk",
+   "score": 86,
+   "status": "healthy",
+   "checks": {
+    "checked": "2026-12-28T12:31:12.185Z",
+    "https": true,
+    "up": true,
+    "status": 200,
+    "error": null,
+    "responseMs": 2228,
+    "finalUrl": "https://gloryfashion.co.uk/",
+    "httpsRedirect": true,
+    "ssl": {
+     "ok": true,
+     "valid": true,
+     "error": null,
+     "issuer": "Let's Encrypt",
+     "expires": "2027-03-21",
+     "daysLeft": 82
+    },
+    "domain": {
+     "ok": true,
+     "expires": "2027-06-24",
+     "daysLeft": 178,
+     "registrar": "Register.com Inc t/a Network Solutions"
+    },
+    "headers": {
+     "hsts": true,
+     "nosniff": true,
+     "frame": true,
+     "server": "hcdn",
+     "poweredBy": null,
+     "cache": null
+    },
+    "php": null,
+    "page": {
+     "title": "Fashion and Clothing Website",
+     "description": null,
+     "robots": "max-image-preview:large",
+     "ogImage": false,
+     "canonical": true,
+     "viewport": true,
+     "lang": "en-US",
+     "h1": 5,
+     "wordpress": "hidden",
+     "elementor": "4.4.4",
+     "woocommerce": null,
+     "images": 29,
+     "imagesNoAlt": 9,
+     "mixedContent": 0,
+     "bytes": 121516,
+     "linkCount": 9
+    },
+    "wordpress": "hidden",
+    "wordpressLatest": "7.2",
+    "security": {
+     "usersExposed": 0,
+     "xmlrpc": true,
+     "readme": true
+    },
+    "seo": {
+     "robotsTxt": true,
+     "sitemap": "wp-sitemap.xml",
+     "blockedByRobots": false
+    },
+    "links": {
+     "checked": 9,
+     "broken": []
+    }
+   },
+   "lighthouse": {
+    "performance": 57,
+    "accessibility": 83,
+    "bestPractices": 100,
+    "seo": 92,
+    "lcp": "7.5 s",
+    "cls": "0.003",
+    "tbt": "260 ms",
+    "weightKB": 3863,
+    "topFix": [
+     "Eliminate render-blocking resources",
+     "Initial server response time was short"
+    ]
+   },
+   "issues": [
+    {
+     "sev": "warning",
+     "key": "no-description",
+     "title": "Homepage has no meta description",
+     "fix": "Write a 150–160 character description in the SEO plugin."
+    },
+    {
+     "sev": "warning",
+     "key": "slow-mobile",
+     "title": "Slow on mobile (speed 57/100)",
+     "fix": "Biggest wins: Eliminate render-blocking resources; Initial server response time was short"
+    },
+    {
+     "sev": "info",
+     "key": "many-h1",
+     "title": "Homepage has 5 H1 headings",
+     "fix": "Keep one H1; change the others to H2."
+    },
+    {
+     "sev": "info",
+     "key": "alt-text",
+     "title": "9 images have no alt text",
+     "fix": "Add alt text in the Media Library (helps SEO and accessibility)."
+    },
+    {
+     "sev": "info",
+     "key": "xmlrpc",
+     "title": "XML-RPC is enabled (common attack target)",
+     "fix": "Disable XML-RPC if Jetpack/apps don't need it."
+    },
+    {
+     "sev": "info",
+     "key": "readme",
+     "title": "readme.html reveals WordPress details",
+     "fix": "Delete /readme.html from the server."
+    }
+   ]
+  },
+  {
+   "name": "Naseer Garments",
+   "url": "https://naseergarments.com/",
+   "group": "Fashion & e-commerce",
+   "env": "live",
+   "id": "naseergarments-com",
+   "score": 47,
+   "status": "critical",
+   "checks": {
+    "checked": "2026-12-28T12:31:14.376Z",
+    "https": true,
+    "up": true,
+    "status": 200,
+    "error": null,
+    "responseMs": 1406,
+    "finalUrl": "https://naseergarments.com/",
+    "httpsRedirect": true,
+    "ssl": {
+     "ok": true,
+     "valid": true,
+     "error": null,
+     "issuer": "Let's Encrypt",
+     "expires": "2027-01-31",
+     "daysLeft": 34
+    },
+    "domain": {
+     "ok": true,
+     "expires": "2027-09-30",
+     "daysLeft": 276,
+     "registrar": "HOSTINGER operations, UAB"
+    },
+    "headers": {
+     "hsts": true,
+     "nosniff": true,
+     "frame": true,
+     "server": "hcdn",
+     "poweredBy": null,
+     "cache": null
+    },
+    "php": null,
+    "page": {
+     "title": "Naseer Readymade Garments – Uniforms, Apparels and Safety Equipment",
+     "description": null,
+     "robots": "noindex, nofollow",
+     "ogImage": false,
+     "canonical": true,
+     "viewport": true,
+     "lang": "en-US",
+     "h1": 1,
+     "wordpress": "hidden",
+     "elementor": null,
+     "woocommerce": null,
+     "images": 11,
+     "imagesNoAlt": 11,
+     "mixedContent": 0,
+     "bytes": 126401,
+     "linkCount": 13
+    },
+    "wordpress": "hidden",
+    "wordpressLatest": "7.2",
+    "security": {
+     "usersExposed": 0,
+     "xmlrpc": true,
+     "readme": true
+    },
+    "seo": {
+     "robotsTxt": true,
+     "sitemap": "sitemap.xml",
+     "blockedByRobots": false
+    },
+    "links": {
+     "checked": 13,
+     "broken": []
+    }
+   },
+   "lighthouse": {
+    "performance": 86,
+    "accessibility": 91,
+    "bestPractices": 96,
+    "seo": 46,
+    "lcp": "3.4 s",
+    "cls": "0.027",
+    "tbt": "0 ms",
+    "weightKB": 377,
+    "topFix": [
+     "Eliminate render-blocking resources",
+     "Initial server response time was short"
+    ]
+   },
+   "issues": [
+    {
+     "sev": "critical",
+     "key": "noindex",
+     "title": "Live site is hidden from Google (noindex)",
+     "fix": "Settings → Reading → untick 'Discourage search engines'."
+    },
+    {
+     "sev": "warning",
+     "key": "no-description",
+     "title": "Homepage has no meta description",
+     "fix": "Write a 150–160 character description in the SEO plugin."
+    },
+    {
+     "sev": "warning",
+     "key": "seo-score",
+     "title": "Google SEO checks score 46/100",
+     "fix": "Run Lighthouse → SEO and fix the listed items."
+    },
+    {
+     "sev": "info",
+     "key": "alt-text",
+     "title": "11 images have no alt text",
+     "fix": "Add alt text in the Media Library (helps SEO and accessibility)."
+    },
+    {
+     "sev": "info",
+     "key": "xmlrpc",
+     "title": "XML-RPC is enabled (common attack target)",
+     "fix": "Disable XML-RPC if Jetpack/apps don't need it."
+    },
+    {
+     "sev": "info",
+     "key": "readme",
+     "title": "readme.html reveals WordPress details",
+     "fix": "Delete /readme.html from the server."
+    }
+   ]
+  },
+  {
+   "name": "Silver Victory Fashion",
+   "url": "https://silvervictoryfashion.com/",
+   "group": "Fashion & e-commerce",
+   "env": "live",
+   "id": "silvervictoryfashion-com",
+   "score": 62,
+   "status": "attention",
+   "checks": {
+    "checked": "2026-12-28T12:31:15.785Z",
+    "https": true,
+    "up": true,
+    "status": 200,
+    "error": null,
+    "responseMs": 612,
+    "finalUrl": "https://silvervictoryfashion.com/",
+    "httpsRedirect": false,
+    "ssl": {
+     "ok": true,
+     "valid": true,
+     "error": null,
+     "issuer": "Let's Encrypt",
+     "expires": "2027-02-15",
+     "daysLeft": 48
+    },
+    "domain": {
+     "ok": true,
+     "expires": "2027-09-15",
+     "daysLeft": 260,
+     "registrar": "Network Solutions, LLC"
+    },
+    "headers": {
+     "hsts": true,
+     "nosniff": true,
+     "frame": true,
+     "server": "Apache",
+     "poweredBy": null,
+     "cache": null
+    },
+    "php": null,
+    "page": {
+     "title": "silverfashion",
+     "description": null,
+     "robots": "max-image-preview:large",
+     "ogImage": false,
+     "canonical": true,
+     "viewport": true,
+     "lang": "en-US",
+     "h1": 0,
+     "wordpress": "hidden",
+     "elementor": "4.4.4",
+     "woocommerce": null,
+     "images": 89,
+     "imagesNoAlt": 7,
+     "mixedContent": 99,
+     "bytes": 212149,
+     "linkCount": 7
+    },
+    "wordpress": "hidden",
+    "wordpressLatest": "7.2",
+    "security": {
+     "usersExposed": 0,
+     "xmlrpc": true,
+     "readme": true
+    },
+    "seo": {
+     "robotsTxt": true,
+     "sitemap": "wp-sitemap.xml",
+     "blockedByRobots": false
+    },
+    "links": {
+     "checked": 7,
+     "broken": []
+    }
+   },
+   "lighthouse": {
+    "performance": 59,
+    "accessibility": 82,
+    "bestPractices": 79,
+    "seo": 85,
+    "lcp": "11.3 s",
+    "cls": "0.041",
+    "tbt": "0 ms",
+    "weightKB": 52980,
+    "topFix": [
+     "Defer offscreen images",
+     "Serve images in next-gen formats",
+     "Use HTTP/2"
+    ]
+   },
+   "issues": [
+    {
+     "sev": "serious",
+     "key": "no-https-redirect",
+     "title": "http:// does not redirect to https://",
+     "fix": "Force HTTPS in the hosting panel or Really Simple SSL."
+    },
+    {
+     "sev": "warning",
+     "key": "no-description",
+     "title": "Homepage has no meta description",
+     "fix": "Write a 150–160 character description in the SEO plugin."
+    },
+    {
+     "sev": "warning",
+     "key": "no-h1",
+     "title": "Homepage has no H1 heading",
+     "fix": "Make the main hero heading an H1 in Elementor."
+    },
+    {
+     "sev": "warning",
+     "key": "mixed-content",
+     "title": "99 item(s) load over insecure http://",
+     "fix": "Update the URLs to https:// (Better Search Replace)."
+    },
+    {
+     "sev": "warning",
+     "key": "slow-mobile",
+     "title": "Slow on mobile (speed 59/100)",
+     "fix": "Biggest wins: Defer offscreen images; Serve images in next-gen formats; Use HTTP/2"
+    },
+    {
+     "sev": "info",
+     "key": "alt-text",
+     "title": "7 images have no alt text",
+     "fix": "Add alt text in the Media Library (helps SEO and accessibility)."
+    },
+    {
+     "sev": "info",
+     "key": "xmlrpc",
+     "title": "XML-RPC is enabled (common attack target)",
+     "fix": "Disable XML-RPC if Jetpack/apps don't need it."
+    },
+    {
+     "sev": "info",
+     "key": "readme",
+     "title": "readme.html reveals WordPress details",
+     "fix": "Delete /readme.html from the server."
+    }
+   ]
+  },
+  {
+   "name": "Ayura Holistic Wellness",
+   "url": "https://ayuraholisticwellness.co.uk/",
+   "group": "Beauty & wellness",
+   "env": "live",
+   "id": "ayuraholisticwellness-co-uk",
+   "score": 61,
+   "status": "attention",
+   "checks": {
+    "checked": "2026-12-28T12:31:17.454Z",
+    "https": true,
+    "up": true,
+    "status": 200,
+    "error": null,
+    "responseMs": 749,
+    "finalUrl": "https://ayuraholisticwellness.co.uk/",
+    "httpsRedirect": true,
+    "ssl": {
+     "ok": true,
+     "valid": true,
+     "error": null,
+     "issuer": "Let's Encrypt",
+     "expires": "2027-02-01",
+     "daysLeft": 34
+    },
+    "domain": {
+     "ok": false,
+     "error": "HTTP 429"
+    },
+    "headers": {
+     "hsts": true,
+     "nosniff": true,
+     "frame": true,
+     "server": "Apache",
+     "poweredBy": null,
+     "cache": null
+    },
+    "php": null,
+    "page": {
+     "title": null,
+     "description": null,
+     "robots": "max-image-preview:large",
+     "ogImage": false,
+     "canonical": true,
+     "viewport": true,
+     "lang": "en-US",
+     "h1": 0,
+     "wordpress": "hidden",
+     "elementor": "4.4.4",
+     "woocommerce": "yes",
+     "images": 24,
+     "imagesNoAlt": 17,
+     "mixedContent": 0,
+     "bytes": 146887,
+     "linkCount": 11
+    },
+    "wordpress": "hidden",
+    "wordpressLatest": "7.2",
+    "security": {
+     "usersExposed": 0,
+     "xmlrpc": true,
+     "readme": true
+    },
+    "seo": {
+     "robotsTxt": true,
+     "sitemap": "wp-sitemap.xml",
+     "blockedByRobots": false
+    },
+    "links": {
+     "checked": 11,
+     "broken": []
+    }
+   },
+   "lighthouse": {
+    "performance": 49,
+    "accessibility": 78,
+    "bestPractices": 100,
+    "seo": 77,
+    "lcp": "18.2 s",
+    "cls": "0.073",
+    "tbt": "430 ms",
+    "weightKB": 5186,
+    "topFix": [
+     "Defer offscreen images",
+     "Serve images in next-gen formats",
+     "Use HTTP/2"
+    ]
+   },
+   "issues": [
+    {
+     "sev": "serious",
+     "key": "slow-mobile",
+     "title": "Very slow on mobile (speed 49/100)",
+     "fix": "Biggest wins: Defer offscreen images; Serve images in next-gen formats; Use HTTP/2"
+    },
+    {
+     "sev": "warning",
+     "key": "no-title",
+     "title": "Homepage has no title tag",
+     "fix": "Set an SEO title in Yoast / Rank Math."
+    },
+    {
+     "sev": "warning",
+     "key": "no-description",
+     "title": "Homepage has no meta description",
+     "fix": "Write a 150–160 character description in the SEO plugin."
+    },
+    {
+     "sev": "warning",
+     "key": "no-h1",
+     "title": "Homepage has no H1 heading",
+     "fix": "Make the main hero heading an H1 in Elementor."
+    },
+    {
+     "sev": "warning",
+     "key": "seo-score",
+     "title": "Google SEO checks score 77/100",
+     "fix": "Run Lighthouse → SEO and fix the listed items."
+    },
+    {
+     "sev": "info",
+     "key": "alt-text",
+     "title": "17 images have no alt text",
+     "fix": "Add alt text in the Media Library (helps SEO and accessibility)."
+    },
+    {
+     "sev": "info",
+     "key": "xmlrpc",
+     "title": "XML-RPC is enabled (common attack target)",
+     "fix": "Disable XML-RPC if Jetpack/apps don't need it."
+    },
+    {
+     "sev": "info",
+     "key": "readme",
+     "title": "readme.html reveals WordPress details",
+     "fix": "Delete /readme.html from the server."
+    },
+    {
+     "sev": "info",
+     "key": "a11y-score",
+     "title": "Accessibility score 78/100",
+     "fix": "Fix colour contrast, link names and alt text."
+    }
+   ]
+  },
+  {
+   "name": "Ridley Beauty Zone",
+   "url": "https://www.ridleybeautyzone.co.uk/",
+   "group": "Beauty & wellness",
+   "env": "live",
+   "id": "ridleybeautyzone-co-uk",
+   "score": 62,
+   "status": "attention",
+   "checks": {
+    "checked": "2026-12-28T12:31:18.977Z",
+    "https": true,
+    "up": true,
+    "status": 200,
+    "error": null,
+    "responseMs": 715,
+    "finalUrl": "https://www.ridleybeautyzone.co.uk/",
+    "httpsRedirect": false,
+    "ssl": {
+     "ok": true,
+     "valid": true,
+     "error": null,
+     "issuer": "Let's Encrypt",
+     "expires": "2027-01-31",
+     "daysLeft": 33
+    },
+    "domain": {
+     "ok": false,
+     "error": "HTTP 429"
+    },
+    "headers": {
+     "hsts": true,
+     "nosniff": true,
+     "frame": true,
+     "server": "Apache",
+     "poweredBy": null,
+     "cache": null
+    },
+    "php": null,
+    "page": {
+     "title": null,
+     "description": null,
+     "robots": "max-image-preview:large",
+     "ogImage": false,
+     "canonical": true,
+     "viewport": true,
+     "lang": "en-US",
+     "h1": 2,
+     "wordpress": "hidden",
+     "elementor": "4.4.4",
+     "woocommerce": null,
+     "images": 32,
+     "imagesNoAlt": 4,
+     "mixedContent": 30,
+     "bytes": 165426,
+     "linkCount": 8
+    },
+    "wordpress": "hidden",
+    "wordpressLatest": "7.2",
+    "security": {
+     "usersExposed": 0,
+     "xmlrpc": true,
+     "readme": true
+    },
+    "seo": {
+     "robotsTxt": true,
+     "sitemap": "wp-sitemap.xml",
+     "blockedByRobots": false
+    },
+    "links": {
+     "checked": 8,
+     "broken": []
+    }
+   },
+   "lighthouse": {
+    "performance": 60,
+    "accessibility": 89,
+    "bestPractices": 79,
+    "seo": 85,
+    "lcp": "28.0 s",
+    "cls": "0",
+    "tbt": "120 ms",
+    "weightKB": 10236,
+    "topFix": [
+     "Serve images in next-gen formats",
+     "Properly size images",
+     "Eliminate render-blocking resources"
+    ]
+   },
+   "issues": [
+    {
+     "sev": "serious",
+     "key": "no-https-redirect",
+     "title": "http:// does not redirect to https://",
+     "fix": "Force HTTPS in the hosting panel or Really Simple SSL."
+    },
+    {
+     "sev": "warning",
+     "key": "no-title",
+     "title": "Homepage has no title tag",
+     "fix": "Set an SEO title in Yoast / Rank Math."
+    },
+    {
+     "sev": "warning",
+     "key": "no-description",
+     "title": "Homepage has no meta description",
+     "fix": "Write a 150–160 character description in the SEO plugin."
+    },
+    {
+     "sev": "warning",
+     "key": "mixed-content",
+     "title": "30 item(s) load over insecure http://",
+     "fix": "Update the URLs to https:// (Better Search Replace)."
+    },
+    {
+     "sev": "warning",
+     "key": "slow-mobile",
+     "title": "Slow on mobile (speed 60/100)",
+     "fix": "Biggest wins: Serve images in next-gen formats; Properly size images; Eliminate render-blocking resources"
+    },
+    {
+     "sev": "info",
+     "key": "many-h1",
+     "title": "Homepage has 2 H1 headings",
+     "fix": "Keep one H1; change the others to H2."
+    },
+    {
+     "sev": "info",
+     "key": "xmlrpc",
+     "title": "XML-RPC is enabled (common attack target)",
+     "fix": "Disable XML-RPC if Jetpack/apps don't need it."
+    },
+    {
+     "sev": "info",
+     "key": "readme",
+     "title": "readme.html reveals WordPress details",
+     "fix": "Delete /readme.html from the server."
+    }
+   ]
+  },
+  {
+   "name": "Lola's Beauty Salon",
+   "url": "https://lolassaloon.tasneemkausar.com/",
+   "group": "Beauty & wellness",
+   "env": "staging",
+   "id": "lolassaloon-tasneemkausar-com",
+   "score": 60,
+   "status": "critical",
+   "checks": {
+    "checked": "2026-12-28T12:31:19.210Z",
+    "https": false,
+    "up": false,
+    "status": null,
+    "error": "ENOTFOUND",
+    "responseMs": 60,
+    "finalUrl": null,
+    "httpsRedirect": null,
+    "ssl": {
+     "ok": false,
+     "error": "ENOTFOUND"
+    },
+    "domain": {
+     "ok": false,
+     "error": "HTTP 429"
+    }
+   },
+   "lighthouse": null,
+   "issues": [
+    {
+     "sev": "critical",
+     "key": "down",
+     "title": "Site is not reachable (ENOTFOUND)",
+     "fix": "Check the hosting account, DNS and server error logs."
+    }
+   ]
+  },
+  {
+   "name": "Hair Port",
+   "url": "https://hairport.aqftrading.co.uk/",
+   "group": "Beauty & wellness",
+   "env": "staging",
+   "id": "hairport-aqftrading-co-uk",
+   "score": 62,
+   "status": "attention",
+   "checks": {
+    "checked": "2026-12-28T12:31:19.222Z",
+    "https": true,
+    "up": true,
+    "status": 200,
+    "error": null,
+    "responseMs": 562,
+    "finalUrl": "https://hairport.aqftrading.co.uk/",
+    "httpsRedirect": false,
+    "ssl": {
+     "ok": true,
+     "valid": true,
+     "error": null,
+     "issuer": "Let's Encrypt",
+     "expires": "2027-02-18",
+     "daysLeft": 51
+    },
+    "domain": {
+     "ok": false,
+     "error": "AbortError"
+    },
+    "headers": {
+     "hsts": true,
+     "nosniff": true,
+     "frame": true,
+     "server": "Apache",
+     "poweredBy": null,
+     "cache": null
+    },
+    "php": null,
+    "page": {
+     "title": null,
+     "description": null,
+     "robots": "max-image-preview:large",
+     "ogImage": false,
+     "canonical": true,
+     "viewport": true,
+     "lang": "en-US",
+     "h1": 0,
+     "wordpress": "hidden",
+     "elementor": "4.4.4",
+     "woocommerce": null,
+     "images": 17,
+     "imagesNoAlt": 11,
+     "mixedContent": 1,
+     "bytes": 281811,
+     "linkCount": 7
+    },
+    "wordpress": "hidden",
+    "wordpressLatest": "7.2",
+    "security": {
+     "usersExposed": 0,
+     "xmlrpc": true,
+     "readme": true
+    },
+    "seo": {
+     "robotsTxt": true,
+     "sitemap": "wp-sitemap.xml",
+     "blockedByRobots": false
+    },
+    "links": {
+     "checked": 7,
+     "broken": []
+    }
+   },
+   "lighthouse": {
+    "performance": 74,
+    "accessibility": 86,
+    "bestPractices": 79,
+    "seo": 85,
+    "lcp": "4.6 s",
+    "cls": "0.005",
+    "tbt": "70 ms",
+    "weightKB": 2164,
+    "topFix": [
+     "Eliminate render-blocking resources",
+     "Use HTTP/2",
+     "Initial server response time was short"
+    ]
+   },
+   "issues": [
+    {
+     "sev": "serious",
+     "key": "no-https-redirect",
+     "title": "http:// does not redirect to https://",
+     "fix": "Force HTTPS in the hosting panel or Really Simple SSL."
+    },
+    {
+     "sev": "warning",
+     "key": "no-title",
+     "title": "Homepage has no title tag",
+     "fix": "Set an SEO title in Yoast / Rank Math."
+    },
+    {
+     "sev": "warning",
+     "key": "no-description",
+     "title": "Homepage has no meta description",
+     "fix": "Write a 150–160 character description in the SEO plugin."
+    },
+    {
+     "sev": "warning",
+     "key": "no-h1",
+     "title": "Homepage has no H1 heading",
+     "fix": "Make the main hero heading an H1 in Elementor."
+    },
+    {
+     "sev": "warning",
+     "key": "mixed-content",
+     "title": "1 item(s) load over insecure http://",
+     "fix": "Update the URLs to https:// (Better Search Replace)."
+    },
+    {
+     "sev": "info",
+     "key": "alt-text",
+     "title": "11 images have no alt text",
+     "fix": "Add alt text in the Media Library (helps SEO and accessibility)."
+    },
+    {
+     "sev": "info",
+     "key": "xmlrpc",
+     "title": "XML-RPC is enabled (common attack target)",
+     "fix": "Disable XML-RPC if Jetpack/apps don't need it."
+    },
+    {
+     "sev": "info",
+     "key": "readme",
+     "title": "readme.html reveals WordPress details",
+     "fix": "Delete /readme.html from the server."
+    }
+   ]
+  },
+  {
+   "name": "Biters",
+   "url": "https://biters.aqftrading.co.uk/",
+   "group": "Food & hospitality",
+   "env": "staging",
+   "id": "biters-aqftrading-co-uk",
+   "score": 46,
+   "status": "attention",
+   "checks": {
+    "checked": "2026-12-28T12:31:19.780Z",
+    "https": true,
+    "up": true,
+    "status": 200,
+    "error": null,
+    "responseMs": 725,
+    "finalUrl": "https://biters.aqftrading.co.uk/",
+    "httpsRedirect": false,
+    "ssl": {
+     "ok": true,
+     "valid": true,
+     "error": null,
+     "issuer": "Let's Encrypt",
+     "expires": "2027-02-05",
+     "daysLeft": 38
+    },
+    "domain": {
+     "ok": false,
+     "error": "AbortError"
+    },
+    "headers": {
+     "hsts": true,
+     "nosniff": true,
+     "frame": true,
+     "server": "Apache",
+     "poweredBy": null,
+     "cache": null
+    },
+    "php": null,
+    "page": {
+     "title": null,
+     "description": null,
+     "robots": "max-image-preview:large",
+     "ogImage": false,
+     "canonical": true,
+     "viewport": true,
+     "lang": "en-US",
+     "h1": 0,
+     "wordpress": "hidden",
+     "elementor": "4.4.4",
+     "woocommerce": "yes",
+     "images": 99,
+     "imagesNoAlt": 15,
+     "mixedContent": 41,
+     "bytes": 334994,
+     "linkCount": 11
+    },
+    "wordpress": "hidden",
+    "wordpressLatest": "7.2",
+    "security": {
+     "usersExposed": 0,
+     "xmlrpc": true,
+     "readme": true
+    },
+    "seo": {
+     "robotsTxt": true,
+     "sitemap": "wp-sitemap.xml",
+     "blockedByRobots": false
+    },
+    "links": {
+     "checked": 11,
+     "broken": []
+    }
+   },
+   "lighthouse": {
+    "performance": 41,
+    "accessibility": 78,
+    "bestPractices": 96,
+    "seo": 85,
+    "lcp": "8.4 s",
+    "cls": "0.002",
+    "tbt": "1,130 ms",
+    "weightKB": 3528,
+    "topFix": [
+     "Eliminate render-blocking resources",
+     "Use HTTP/2",
+     "Defer offscreen images"
+    ]
+   },
+   "issues": [
+    {
+     "sev": "serious",
+     "key": "no-https-redirect",
+     "title": "http:// does not redirect to https://",
+     "fix": "Force HTTPS in the hosting panel or Really Simple SSL."
+    },
+    {
+     "sev": "serious",
+     "key": "slow-mobile",
+     "title": "Very slow on mobile (speed 41/100)",
+     "fix": "Biggest wins: Eliminate render-blocking resources; Use HTTP/2; Defer offscreen images"
+    },
+    {
+     "sev": "warning",
+     "key": "no-title",
+     "title": "Homepage has no title tag",
+     "fix": "Set an SEO title in Yoast / Rank Math."
+    },
+    {
+     "sev": "warning",
+     "key": "no-description",
+     "title": "Homepage has no meta description",
+     "fix": "Write a 150–160 character description in the SEO plugin."
+    },
+    {
+     "sev": "warning",
+     "key": "no-h1",
+     "title": "Homepage has no H1 heading",
+     "fix": "Make the main hero heading an H1 in Elementor."
+    },
+    {
+     "sev": "warning",
+     "key": "mixed-content",
+     "title": "41 item(s) load over insecure http://",
+     "fix": "Update the URLs to https:// (Better Search Replace)."
+    },
+    {
+     "sev": "info",
+     "key": "alt-text",
+     "title": "15 images have no alt text",
+     "fix": "Add alt text in the Media Library (helps SEO and accessibility)."
+    },
+    {
+     "sev": "info",
+     "key": "xmlrpc",
+     "title": "XML-RPC is enabled (common attack target)",
+     "fix": "Disable XML-RPC if Jetpack/apps don't need it."
+    },
+    {
+     "sev": "info",
+     "key": "readme",
+     "title": "readme.html reveals WordPress details",
+     "fix": "Delete /readme.html from the server."
+    },
+    {
+     "sev": "info",
+     "key": "a11y-score",
+     "title": "Accessibility score 78/100",
+     "fix": "Fix colour contrast, link names and alt text."
+    }
+   ]
+  },
+  {
+   "name": "Smokey Yard",
+   "url": "https://smokeyyard.co.uk/",
+   "group": "Food & hospitality",
+   "env": "live",
+   "id": "smokeyyard-co-uk",
+   "score": 71,
+   "status": "attention",
+   "checks": {
+    "checked": "2026-12-28T12:31:22.817Z",
+    "https": true,
+    "up": true,
+    "status": 200,
+    "error": null,
+    "responseMs": 406,
+    "finalUrl": "https://smokeyyard.co.uk/",
+    "httpsRedirect": true,
+    "ssl": {
+     "ok": true,
+     "valid": true,
+     "error": null,
+     "issuer": "Let's Encrypt",
+     "expires": "2027-03-01",
+     "daysLeft": 63
+    },
+    "domain": {
+     "ok": false,
+     "error": "HTTP 429"
+    },
+    "headers": {
+     "hsts": false,
+     "nosniff": false,
+     "frame": false,
+     "server": "nginx",
+     "poweredBy": "PHP/8.3.38, PleskLin",
+     "cache": null
+    },
+    "php": "8.3.38",
+    "page": {
+     "title": "Smokey Yard – Smokey Yard",
+     "description": null,
+     "robots": "max-image-preview:large",
+     "ogImage": false,
+     "canonical": true,
+     "viewport": true,
+     "lang": "en-GB",
+     "h1": 1,
+     "wordpress": "7.2",
+     "elementor": "4.3.4",
+     "woocommerce": "11.4.1",
+     "images": 21,
+     "imagesNoAlt": 12,
+     "mixedContent": 0,
+     "bytes": 262737,
+     "linkCount": 14
+    },
+    "wordpress": "7.2",
+    "wordpressLatest": "7.2",
+    "security": {
+     "usersExposed": 0,
+     "xmlrpc": true,
+     "readme": false
+    },
+    "seo": {
+     "robotsTxt": true,
+     "sitemap": "wp-sitemap.xml",
+     "blockedByRobots": false
+    },
+    "links": {
+     "checked": 14,
+     "broken": [
+      {
+       "url": "https://smokeyyard.co.uk/state.cartItem.permalink",
+       "status": 404,
+       "error": null
+      }
+     ]
+    }
+   },
+   "lighthouse": {
+    "performance": 39,
+    "accessibility": 93,
+    "bestPractices": 79,
+    "seo": 85,
+    "lcp": "15.3 s",
+    "cls": "0.001",
+    "tbt": "870 ms",
+    "weightKB": 8201,
+    "topFix": [
+     "Eliminate render-blocking resources",
+     "Reduce unused JavaScript",
+     "Serve images in next-gen formats"
+    ]
+   },
+   "issues": [
+    {
+     "sev": "serious",
+     "key": "slow-mobile",
+     "title": "Very slow on mobile (speed 39/100)",
+     "fix": "Biggest wins: Eliminate render-blocking resources; Reduce unused JavaScript; Serve images in next-gen formats"
+    },
+    {
+     "sev": "warning",
+     "key": "no-description",
+     "title": "Homepage has no meta description",
+     "fix": "Write a 150–160 character description in the SEO plugin."
+    },
+    {
+     "sev": "warning",
+     "key": "broken-links",
+     "title": "1 broken link(s) on the homepage",
+     "fix": "Fix or remove: /state.cartItem.permalink"
+    },
+    {
+     "sev": "info",
+     "key": "alt-text",
+     "title": "12 images have no alt text",
+     "fix": "Add alt text in the Media Library (helps SEO and accessibility)."
+    },
+    {
+     "sev": "info",
+     "key": "php-exposed",
+     "title": "Server reveals its PHP version",
+     "fix": "Hide the X-Powered-By header (expose_php = Off)."
+    },
+    {
+     "sev": "info",
+     "key": "xmlrpc",
+     "title": "XML-RPC is enabled (common attack target)",
+     "fix": "Disable XML-RPC if Jetpack/apps don't need it."
+    },
+    {
+     "sev": "info",
+     "key": "no-hsts",
+     "title": "No HSTS security header",
+     "fix": "Add Strict-Transport-Security via the host or a headers plugin."
+    }
+   ]
+  },
+  {
+   "name": "JD Consortium",
+   "url": "https://jdconsortiumltd.uk/",
+   "group": "Home & construction",
+   "env": "live",
+   "id": "jdconsortiumltd-uk",
+   "score": 57,
+   "status": "attention",
+   "checks": {
+    "checked": "2026-12-28T12:31:23.921Z",
+    "https": true,
+    "up": true,
+    "status": 200,
+    "error": null,
+    "responseMs": 759,
+    "finalUrl": "https://jdconsortiumltd.uk/",
+    "httpsRedirect": false,
+    "ssl": {
+     "ok": true,
+     "valid": true,
+     "error": null,
+     "issuer": "Let's Encrypt",
+     "expires": "2027-02-02",
+     "daysLeft": 36
+    },
+    "domain": {
+     "ok": false,
+     "error": "HTTP 429"
+    },
+    "headers": {
+     "hsts": true,
+     "nosniff": true,
+     "frame": true,
+     "server": "Apache",
+     "poweredBy": null,
+     "cache": null
+    },
+    "php": null,
+    "page": {
+     "title": null,
+     "description": null,
+     "robots": "max-image-preview:large",
+     "ogImage": false,
+     "canonical": true,
+     "viewport": true,
+     "lang": "en-US",
+     "h1": 0,
+     "wordpress": "hidden",
+     "elementor": "4.4.4",
+     "woocommerce": "yes",
+     "images": 40,
+     "imagesNoAlt": 12,
+     "mixedContent": 32,
+     "bytes": 282924,
+     "linkCount": 4
+    },
+    "wordpress": "hidden",
+    "wordpressLatest": "7.2",
+    "security": {
+     "usersExposed": 0,
+     "xmlrpc": true,
+     "readme": true
+    },
+    "seo": {
+     "robotsTxt": true,
+     "sitemap": "wp-sitemap.xml",
+     "blockedByRobots": false
+    },
+    "links": {
+     "checked": 4,
+     "broken": []
+    }
+   },
+   "lighthouse": {
+    "performance": 64,
+    "accessibility": 88,
+    "bestPractices": 79,
+    "seo": 85,
+    "lcp": "7.5 s",
+    "cls": "0.018",
+    "tbt": "60 ms",
+    "weightKB": 5428,
+    "topFix": [
+     "Eliminate render-blocking resources",
+     "Use HTTP/2",
+     "Serve images in next-gen formats"
+    ]
+   },
+   "issues": [
+    {
+     "sev": "serious",
+     "key": "no-https-redirect",
+     "title": "http:// does not redirect to https://",
+     "fix": "Force HTTPS in the hosting panel or Really Simple SSL."
+    },
+    {
+     "sev": "warning",
+     "key": "no-title",
+     "title": "Homepage has no title tag",
+     "fix": "Set an SEO title in Yoast / Rank Math."
+    },
+    {
+     "sev": "warning",
+     "key": "no-description",
+     "title": "Homepage has no meta description",
+     "fix": "Write a 150–160 character description in the SEO plugin."
+    },
+    {
+     "sev": "warning",
+     "key": "no-h1",
+     "title": "Homepage has no H1 heading",
+     "fix": "Make the main hero heading an H1 in Elementor."
+    },
+    {
+     "sev": "warning",
+     "key": "mixed-content",
+     "title": "32 item(s) load over insecure http://",
+     "fix": "Update the URLs to https:// (Better Search Replace)."
+    },
+    {
+     "sev": "warning",
+     "key": "slow-mobile",
+     "title": "Slow on mobile (speed 64/100)",
+     "fix": "Biggest wins: Eliminate render-blocking resources; Use HTTP/2; Serve images in next-gen formats"
+    },
+    {
+     "sev": "info",
+     "key": "alt-text",
+     "title": "12 images have no alt text",
+     "fix": "Add alt text in the Media Library (helps SEO and accessibility)."
+    },
+    {
+     "sev": "info",
+     "key": "xmlrpc",
+     "title": "XML-RPC is enabled (common attack target)",
+     "fix": "Disable XML-RPC if Jetpack/apps don't need it."
+    },
+    {
+     "sev": "info",
+     "key": "readme",
+     "title": "readme.html reveals WordPress details",
+     "fix": "Delete /readme.html from the server."
+    }
+   ]
+  },
+  {
+   "name": "ABL Design & Build",
+   "url": "https://abldesignandbuild.co.uk/",
+   "group": "Home & construction",
+   "env": "live",
+   "id": "abldesignandbuild-co-uk",
+   "score": 60,
+   "status": "attention",
+   "checks": {
+    "checked": "2026-12-28T12:31:24.183Z",
+    "https": true,
+    "up": true,
+    "status": 200,
+    "error": null,
+    "responseMs": 1646,
+    "finalUrl": "https://abldesignandbuild.co.uk/",
+    "httpsRedirect": true,
+    "ssl": {
+     "ok": true,
+     "valid": true,
+     "error": null,
+     "issuer": "Let's Encrypt",
+     "expires": "2027-01-15",
+     "daysLeft": 17
+    },
+    "domain": {
+     "ok": false,
+     "error": "HTTP 429"
+    },
+    "headers": {
+     "hsts": false,
+     "nosniff": false,
+     "frame": false,
+     "server": "Apache",
+     "poweredBy": "PHP/7.4",
+     "cache": null
+    },
+    "php": "7.4",
+    "page": {
+     "title": "House Renovation Builders in Twickenham | Abl design & build",
+     "description": "Trusted house renovation builders in Twickenham. We deliver quality extensions, refurbishments & renovations. Get a free quote today",
+     "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+     "ogImage": true,
+     "canonical": true,
+     "viewport": true,
+     "lang": "en-GB",
+     "h1": 1,
+     "wordpress": "7.2",
+     "elementor": "4.4.4",
+     "woocommerce": null,
+     "images": 29,
+     "imagesNoAlt": 29,
+     "mixedContent": 0,
+     "bytes": 157936,
+     "linkCount": 16
+    },
+    "wordpress": "7.2",
+    "wordpressLatest": "7.2",
+    "security": {
+     "usersExposed": 3,
+     "xmlrpc": true,
+     "readme": true
+    },
+    "seo": {
+     "robotsTxt": true,
+     "sitemap": "sitemap_index.xml",
+     "blockedByRobots": false
+    },
+    "links": {
+     "checked": 16,
+     "broken": []
+    }
+   },
+   "lighthouse": {
+    "performance": 67,
+    "accessibility": 88,
+    "bestPractices": 96,
+    "seo": 77,
+    "lcp": "5.9 s",
+    "cls": "0.032",
+    "tbt": "80 ms",
+    "weightKB": 2084,
+    "topFix": [
+     "Eliminate render-blocking resources",
+     "Serve images in next-gen formats",
+     "Reduce initial server response time"
+    ]
+   },
+   "issues": [
+    {
+     "sev": "serious",
+     "key": "php-old",
+     "title": "Server runs old PHP 7.4",
+     "fix": "Switch to PHP 8.2+ in the hosting panel (test on staging first)."
+    },
+    {
+     "sev": "warning",
+     "key": "ssl-expiring",
+     "title": "SSL certificate expires in 17 days",
+     "fix": "Usually renews automatically. Confirm auto-renewal is on."
+    },
+    {
+     "sev": "warning",
+     "key": "users-exposed",
+     "title": "Admin usernames are publicly listed (/wp-json/wp/v2/users)",
+     "fix": "Block user enumeration with a security plugin (Wordfence, Solid Security)."
+    },
+    {
+     "sev": "warning",
+     "key": "slow-mobile",
+     "title": "Slow on mobile (speed 67/100)",
+     "fix": "Biggest wins: Eliminate render-blocking resources; Serve images in next-gen formats; Reduce initial server response time"
+    },
+    {
+     "sev": "warning",
+     "key": "seo-score",
+     "title": "Google SEO checks score 77/100",
+     "fix": "Run Lighthouse → SEO and fix the listed items."
+    },
+    {
+     "sev": "info",
+     "key": "alt-text",
+     "title": "29 images have no alt text",
+     "fix": "Add alt text in the Media Library (helps SEO and accessibility)."
+    },
+    {
+     "sev": "info",
+     "key": "php-exposed",
+     "title": "Server reveals its PHP version",
+     "fix": "Hide the X-Powered-By header (expose_php = Off)."
+    },
+    {
+     "sev": "info",
+     "key": "xmlrpc",
+     "title": "XML-RPC is enabled (common attack target)",
+     "fix": "Disable XML-RPC if Jetpack/apps don't need it."
+    },
+    {
+     "sev": "info",
+     "key": "readme",
+     "title": "readme.html reveals WordPress details",
+     "fix": "Delete /readme.html from the server."
+    },
+    {
+     "sev": "info",
+     "key": "no-hsts",
+     "title": "No HSTS security header",
+     "fix": "Add Strict-Transport-Security via the host or a headers plugin."
+    }
+   ]
+  },
+  {
+   "name": "Union Windows",
+   "url": "https://unionwindows.co.uk/",
+   "group": "Home & construction",
+   "env": "live",
+   "id": "unionwindows-co-uk",
+   "score": 81,
+   "status": "healthy",
+   "checks": {
+    "checked": "2026-12-28T12:31:25.159Z",
+    "https": true,
+    "up": true,
+    "status": 200,
+    "error": null,
+    "responseMs": 3665,
+    "finalUrl": "https://unionwindows.co.uk/",
+    "httpsRedirect": true,
+    "ssl": {
+     "ok": true,
+     "valid": true,
+     "error": null,
+     "issuer": "GoDaddy.com",
+     "expires": "2027-06-09",
+     "daysLeft": 162
+    },
+    "domain": {
+     "ok": false,
+     "error": "HTTP 429"
+    },
+    "headers": {
+     "hsts": false,
+     "nosniff": false,
+     "frame": false,
+     "server": "Apache",
+     "poweredBy": "PHP/8.3.38",
+     "cache": null
+    },
+    "php": "8.3.38",
+    "page": {
+     "title": "Door & Window Installation London | Experts Near You",
+     "description": "Expert door and window installation London. uPVC, aluminium & timber options. Free quotes, professional fitting & 10-year guarantee. Call now!",
+     "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+     "ogImage": true,
+     "canonical": true,
+     "viewport": true,
+     "lang": "en-US",
+     "h1": 1,
+     "wordpress": "7.2",
+     "elementor": "4.1.3",
+     "woocommerce": "yes",
+     "images": 4,
+     "imagesNoAlt": 4,
+     "mixedContent": 0,
+     "bytes": 240869,
+     "linkCount": 7
+    },
+    "wordpress": "7.2",
+    "wordpressLatest": "7.2",
+    "security": {
+     "usersExposed": 1,
+     "xmlrpc": true,
+     "readme": true
+    },
+    "seo": {
+     "robotsTxt": true,
+     "sitemap": "sitemap_index.xml",
+     "blockedByRobots": false
+    },
+    "links": {
+     "checked": 7,
+     "broken": []
+    }
+   },
+   "lighthouse": {
+    "performance": 61,
+    "accessibility": 91,
+    "bestPractices": 100,
+    "seo": 92,
+    "lcp": "5.4 s",
+    "cls": "0.021",
+    "tbt": "160 ms",
+    "weightKB": 1690,
+    "topFix": [
+     "Reduce initial server response time",
+     "Reduce unused JavaScript",
+     "Defer offscreen images"
+    ]
+   },
+   "issues": [
+    {
+     "sev": "warning",
+     "key": "users-exposed",
+     "title": "Admin usernames are publicly listed (/wp-json/wp/v2/users)",
+     "fix": "Block user enumeration with a security plugin (Wordfence, Solid Security)."
+    },
+    {
+     "sev": "warning",
+     "key": "slow-server",
+     "title": "Server is slow to respond (3.7 s)",
+     "fix": "Enable page caching (LiteSpeed Cache / WP Rocket) or upgrade hosting."
+    },
+    {
+     "sev": "warning",
+     "key": "slow-mobile",
+     "title": "Slow on mobile (speed 61/100)",
+     "fix": "Biggest wins: Reduce initial server response time; Reduce unused JavaScript; Defer offscreen images"
+    },
+    {
+     "sev": "info",
+     "key": "php-exposed",
+     "title": "Server reveals its PHP version",
+     "fix": "Hide the X-Powered-By header (expose_php = Off)."
+    },
+    {
+     "sev": "info",
+     "key": "xmlrpc",
+     "title": "XML-RPC is enabled (common attack target)",
+     "fix": "Disable XML-RPC if Jetpack/apps don't need it."
+    },
+    {
+     "sev": "info",
+     "key": "readme",
+     "title": "readme.html reveals WordPress details",
+     "fix": "Delete /readme.html from the server."
+    },
+    {
+     "sev": "info",
+     "key": "no-hsts",
+     "title": "No HSTS security header",
+     "fix": "Add Strict-Transport-Security via the host or a headers plugin."
+    }
+   ]
+  },
+  {
+   "name": "Elit Curtains",
+   "url": "https://elitcurtains.aqftrading.co.uk/",
+   "group": "Home & construction",
+   "env": "staging",
+   "id": "elitcurtains-aqftrading-co-uk",
+   "score": 54,
+   "status": "critical",
+   "checks": {
+    "checked": "2026-12-28T12:31:27.239Z",
+    "https": false,
+    "up": true,
+    "status": 200,
+    "error": null,
+    "responseMs": 352,
+    "finalUrl": "http://elitcurtains.aqftrading.co.uk/404.html",
+    "httpsRedirect": false,
+    "ssl": {
+     "ok": true,
+     "valid": false,
+     "error": "ERR_TLS_CERT_ALTNAME_INVALID",
+     "issuer": "DigiCert Inc",
+     "expires": "2027-02-21",
+     "daysLeft": 55
+    },
+    "domain": {
+     "ok": false,
+     "error": "AbortError"
+    },
+    "headers": {
+     "hsts": false,
+     "nosniff": false,
+     "frame": false,
+     "server": "Apache",
+     "poweredBy": null,
+     "cache": null
+    },
+    "php": null,
+    "page": {
+     "title": "404 Error",
+     "description": null,
+     "robots": "noindex, nofollow",
+     "ogImage": false,
+     "canonical": false,
+     "viewport": true,
+     "lang": "en",
+     "h1": 1,
+     "wordpress": null,
+     "elementor": null,
+     "woocommerce": null,
+     "images": 0,
+     "imagesNoAlt": 0,
+     "mixedContent": 0,
+     "bytes": 746,
+     "linkCount": 0
+    },
+    "wordpress": null,
+    "wordpressLatest": "7.2",
+    "security": {
+     "usersExposed": 0,
+     "xmlrpc": false,
+     "readme": false
+    },
+    "seo": {
+     "robotsTxt": true,
+     "sitemap": null,
+     "blockedByRobots": true
+    },
+    "links": {
+     "checked": 0,
+     "broken": []
+    }
+   },
+   "lighthouse": null,
+   "issues": [
+    {
+     "sev": "critical",
+     "key": "ssl-invalid",
+     "title": "SSL certificate problem: ERR_TLS_CERT_ALTNAME_INVALID",
+     "fix": "Reissue the certificate for the correct domain(s)."
+    },
+    {
+     "sev": "warning",
+     "key": "no-description",
+     "title": "Homepage has no meta description",
+     "fix": "Write a 150–160 character description in the SEO plugin."
+    },
+    {
+     "sev": "info",
+     "key": "noindex",
+     "title": "Hidden from Google (expected on staging)",
+     "fix": "Remove before launch: Settings → Reading → Search engine visibility."
+    }
+   ]
+  },
+  {
+   "name": "Global Link Consultants",
+   "url": "https://globallinkconsultants.uk/",
+   "group": "Business services",
+   "env": "live",
+   "id": "globallinkconsultants-uk",
+   "score": 93,
+   "status": "healthy",
+   "checks": {
+    "checked": "2026-12-28T12:31:28.937Z",
+    "https": true,
+    "up": true,
+    "status": 200,
+    "error": null,
+    "responseMs": 1246,
+    "finalUrl": "https://globallinkconsultants.uk/",
+    "httpsRedirect": true,
+    "ssl": {
+     "ok": true,
+     "valid": true,
+     "error": null,
+     "issuer": "Let's Encrypt",
+     "expires": "2027-02-24",
+     "daysLeft": 57
+    },
+    "domain": {
+     "ok": false,
+     "error": "HTTP 429"
+    },
+    "headers": {
+     "hsts": true,
+     "nosniff": true,
+     "frame": true,
+     "server": "hcdn",
+     "poweredBy": null,
+     "cache": null
+    },
+    "php": null,
+    "page": {
+     "title": "Global Links EN - globallinkconsultants.uk",
+     "description": "At Global Link, we believe every successful future in the UK begins with the right foundation. That’s why we focus on more than just applications we build a",
+     "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+     "ogImage": false,
+     "canonical": true,
+     "viewport": true,
+     "lang": "en-US",
+     "h1": 0,
+     "wordpress": "hidden",
+     "elementor": "4.4.4",
+     "woocommerce": null,
+     "images": 5,
+     "imagesNoAlt": 5,
+     "mixedContent": 0,
+     "bytes": 142797,
+     "linkCount": 5
+    },
+    "wordpress": "hidden",
+    "wordpressLatest": "7.2",
+    "security": {
+     "usersExposed": 0,
+     "xmlrpc": true,
+     "readme": true
+    },
+    "seo": {
+     "robotsTxt": true,
+     "sitemap": "sitemap_index.xml",
+     "blockedByRobots": false
+    },
+    "links": {
+     "checked": 5,
+     "broken": []
+    }
+   },
+   "lighthouse": {
+    "performance": 72,
+    "accessibility": 89,
+    "bestPractices": 93,
+    "seo": 92,
+    "lcp": "4.1 s",
+    "cls": "0",
+    "tbt": "50 ms",
+    "weightKB": 568,
+    "topFix": [
+     "Reduce initial server response time",
+     "Eliminate render-blocking resources"
+    ]
+   },
+   "issues": [
+    {
+     "sev": "warning",
+     "key": "no-h1",
+     "title": "Homepage has no H1 heading",
+     "fix": "Make the main hero heading an H1 in Elementor."
+    },
+    {
+     "sev": "info",
+     "key": "xmlrpc",
+     "title": "XML-RPC is enabled (common attack target)",
+     "fix": "Disable XML-RPC if Jetpack/apps don't need it."
+    },
+    {
+     "sev": "info",
+     "key": "readme",
+     "title": "readme.html reveals WordPress details",
+     "fix": "Delete /readme.html from the server."
+    }
+   ]
+  },
+  {
+   "name": "Nexus Mansfield",
+   "url": "https://nexusmansfield.com/",
+   "group": "Business services",
+   "env": "live",
+   "id": "nexusmansfield-com",
+   "score": 88,
+   "status": "healthy",
+   "checks": {
+    "checked": "2026-12-28T12:31:31.741Z",
+    "https": true,
+    "up": true,
+    "status": 200,
+    "error": null,
+    "responseMs": 1429,
+    "finalUrl": "https://nexusmansfield.com/",
+    "httpsRedirect": true,
+    "ssl": {
+     "ok": true,
+     "valid": true,
+     "error": null,
+     "issuer": "Let's Encrypt",
+     "expires": "2027-03-04",
+     "daysLeft": 65
+    },
+    "domain": {
+     "ok": false,
+     "error": "HTTP 429"
+    },
+    "headers": {
+     "hsts": true,
+     "nosniff": true,
+     "frame": true,
+     "server": "hcdn",
+     "poweredBy": null,
+     "cache": null
+    },
+    "php": null,
+    "page": {
+     "title": "nexusmansfield.com",
+     "description": null,
+     "robots": "max-image-preview:large",
+     "ogImage": false,
+     "canonical": true,
+     "viewport": true,
+     "lang": "en-US",
+     "h1": 0,
+     "wordpress": "hidden",
+     "elementor": null,
+     "woocommerce": "yes",
+     "images": 4,
+     "imagesNoAlt": 4,
+     "mixedContent": 0,
+     "bytes": 174494,
+     "linkCount": 4
+    },
+    "wordpress": "hidden",
+    "wordpressLatest": "7.2",
+    "security": {
+     "usersExposed": 0,
+     "xmlrpc": true,
+     "readme": true
+    },
+    "seo": {
+     "robotsTxt": true,
+     "sitemap": "wp-sitemap.xml",
+     "blockedByRobots": false
+    },
+    "links": {
+     "checked": 4,
+     "broken": []
+    }
+   },
+   "lighthouse": {
+    "performance": 83,
+    "accessibility": 92,
+    "bestPractices": 96,
+    "seo": 92,
+    "lcp": "3.6 s",
+    "cls": "0",
+    "tbt": "20 ms",
+    "weightKB": 415,
+    "topFix": [
+     "Reduce initial server response time"
+    ]
+   },
+   "issues": [
+    {
+     "sev": "warning",
+     "key": "no-description",
+     "title": "Homepage has no meta description",
+     "fix": "Write a 150–160 character description in the SEO plugin."
+    },
+    {
+     "sev": "warning",
+     "key": "no-h1",
+     "title": "Homepage has no H1 heading",
+     "fix": "Make the main hero heading an H1 in Elementor."
+    },
+    {
+     "sev": "info",
+     "key": "xmlrpc",
+     "title": "XML-RPC is enabled (common attack target)",
+     "fix": "Disable XML-RPC if Jetpack/apps don't need it."
+    },
+    {
+     "sev": "info",
+     "key": "readme",
+     "title": "readme.html reveals WordPress details",
+     "fix": "Delete /readme.html from the server."
+    }
+   ]
+  },
+  {
+   "name": "The Tyres Egham",
+   "url": "https://thetyresegham.co.uk/",
+   "group": "Business services",
+   "env": "live",
+   "id": "thetyresegham-co-uk",
+   "score": 88,
+   "status": "healthy",
+   "checks": {
+    "checked": "2026-12-28T12:31:32.073Z",
+    "https": true,
+    "up": true,
+    "status": 200,
+    "error": null,
+    "responseMs": 311,
+    "finalUrl": "https://thetyresegham.co.uk/",
+    "httpsRedirect": true,
+    "ssl": {
+     "ok": true,
+     "valid": true,
+     "error": null,
+     "issuer": "SSL Corporation",
+     "expires": "2027-01-29",
+     "daysLeft": 32
+    },
+    "domain": {
+     "ok": false,
+     "error": "HTTP 429"
+    },
+    "headers": {
+     "hsts": false,
+     "nosniff": false,
+     "frame": false,
+     "server": "LiteSpeed",
+     "poweredBy": "PHP/8.2.37",
+     "cache": null
+    },
+    "php": "8.2.37",
+    "page": {
+     "title": "Tyre Shop & Fitting in Egham | The Tyres Egham",
+     "description": "Looking for tyres in Egham? Search by registration or size and book fitting at our Devils Lane workshop. We also offer puncture repairs and wheel balancing.",
+     "robots": null,
+     "ogImage": false,
+     "canonical": true,
+     "viewport": true,
+     "lang": "en",
+     "h1": 0,
+     "wordpress": null,
+     "elementor": null,
+     "woocommerce": null,
+     "images": 0,
+     "imagesNoAlt": 0,
+     "mixedContent": 0,
+     "bytes": 2121,
+     "linkCount": 0
+    },
+    "wordpress": null,
+    "wordpressLatest": "7.2",
+    "security": {
+     "usersExposed": 0,
+     "xmlrpc": false,
+     "readme": false
+    },
+    "seo": {
+     "robotsTxt": true,
+     "sitemap": "sitemap.xml",
+     "blockedByRobots": false
+    },
+    "links": {
+     "checked": 0,
+     "broken": []
+    }
+   },
+   "lighthouse": {
+    "performance": 57,
+    "accessibility": 85,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcp": "4.4 s",
+    "cls": "0",
+    "tbt": "1,200 ms",
+    "weightKB": 1679,
+    "topFix": [
+     "Eliminate render-blocking resources",
+     "Reduce unused JavaScript"
+    ]
+   },
+   "issues": [
+    {
+     "sev": "warning",
+     "key": "no-h1",
+     "title": "Homepage has no H1 heading",
+     "fix": "Make the main hero heading an H1 in Elementor."
+    },
+    {
+     "sev": "warning",
+     "key": "slow-mobile",
+     "title": "Slow on mobile (speed 57/100)",
+     "fix": "Biggest wins: Eliminate render-blocking resources; Reduce unused JavaScript"
+    },
+    {
+     "sev": "info",
+     "key": "php-exposed",
+     "title": "Server reveals its PHP version",
+     "fix": "Hide the X-Powered-By header (expose_php = Off)."
+    },
+    {
+     "sev": "info",
+     "key": "no-hsts",
+     "title": "No HSTS security header",
+     "fix": "Add Strict-Transport-Security via the host or a headers plugin."
+    }
+   ]
+  },
+  {
+   "name": "Sm@rt Tech Hub",
+   "url": "https://smartechhub.tasneemkausar.com/",
+   "group": "Business services",
+   "env": "staging",
+   "id": "smartechhub-tasneemkausar-com",
+   "score": 60,
+   "status": "critical",
+   "checks": {
+    "checked": "2026-12-28T12:31:32.210Z",
+    "https": false,
+    "up": false,
+    "status": null,
+    "error": "ENOTFOUND",
+    "responseMs": 35,
+    "finalUrl": null,
+    "httpsRedirect": null,
+    "ssl": {
+     "ok": false,
+     "error": "ENOTFOUND"
+    },
+    "domain": {
+     "ok": false,
+     "error": "HTTP 429"
+    }
+   },
+   "lighthouse": null,
+   "issues": [
+    {
+     "sev": "critical",
+     "key": "down",
+     "title": "Site is not reachable (ENOTFOUND)",
+     "fix": "Check the hosting account, DNS and server error logs."
+    }
+   ]
+  }
+ ]
+}
